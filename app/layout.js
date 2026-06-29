@@ -7,7 +7,7 @@ import { ClerkProvider } from '@clerk/nextjs';
 const inter = Inter({ subsets: ['latin']});
 
 export const metadata = {
-  title: "Served - AI Recipes Platform",
+  title: "Servd - AI Recipes Platform",
   description: "AI-powered recipe platform for developers",
 };
 
