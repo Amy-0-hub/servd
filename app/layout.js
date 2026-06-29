@@ -2,9 +2,7 @@ import { Inter } from 'next/font/google';
 import "./globals.css";
 import Header from '../components/Header';
 import { ClerkProvider } from '@clerk/nextjs';
-
-// . means current directory
-// .. means parent directory
+// import { dark } from '@clerk/themes';
 
 const inter = Inter({ subsets: ['latin']});
 
@@ -15,6 +13,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
+    // <ClerkProvider appearance={{ baseTheme: dark }}>
     <ClerkProvider>
     <html lang="en" suppressContentEditableWarning>
       <body className={`${inter.className}`}>
